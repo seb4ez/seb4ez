@@ -21,6 +21,7 @@ Hey, I'm **Seb4Ez**. I mostly work in Python and TypeScript, building lightweigh
 ### Projects
 
 - **[astgate](https://github.com/seb4ez/astgate)** — Zero-dependency structural diff gate for Python and TS/JS repos ([PyPI](https://pypi.org/project/astgate/)). Flags weakened tests, swallowed exceptions, and hook bypasses in agent edits. Full AST checks are Python-only; TS/JS support covers a structural subset.
+- **[rattlegate](https://github.com/seb4ez/rattlegate)** — Zero-dependency C11 static auditor, contract-diff gate, and stdio MCP server for Anthropic Rattle repos. Exports SARIF 2.1.0 and SHA-256 manifests read-only (POSIX).
 - **[jevguard](https://github.com/seb4ez/jevguard)** — Zero-dependency Python runtime for deterministic decision caching (SHA-256 + SQLite) and uncertainty calibration.
 - **[jevguard-mcp](https://github.com/seb4ez/jevguard-mcp)** — Stdio MCP server wrapping JevGuard for Claude Desktop, Cursor, and LibreChat.
 
